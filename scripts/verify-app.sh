@@ -12,7 +12,7 @@ if [[ -n "$expected_version" ]]; then
   [[ "$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")" == "$expected_version" ]]
 fi
 
-for icon_resource in "$resources/Assets.car" "$resources/Nommac.icns"; do
+for icon_resource in "$resources/Assets.car" "$resources/Nommac.icns" "$resources/MenuBarIconTemplate.png" "$resources/MenuBarIconTemplate@2x.png"; do
   [[ -f "$icon_resource" && -s "$icon_resource" && ! -L "$icon_resource" ]]
 done
 /usr/bin/assetutil --info "$resources/Assets.car" | grep '"Name" : "Nommac"' >/dev/null

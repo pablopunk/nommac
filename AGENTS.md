@@ -25,7 +25,7 @@
 
 - Keep files and changes small and focused.
 - Run `make test` for logic changes and `make ci-build` for packaging changes.
-- Treat `Resources/Nommac.icon` as the only app-icon source.
+- Treat `Resources/Nommac.icon` as the only app-icon source and `Resources/MenuBar` as the menu-bar icon source.
 - Preserve unrelated local changes and never commit credentials or signing material.
 
 ## Releases
