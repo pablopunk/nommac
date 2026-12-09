@@ -3,7 +3,11 @@ import SwiftUI
 
 struct NommacStatusLabel: View {
     var body: some View {
-        Label("Nommac", systemImage: "hifispeaker")
+        if let menuBarIcon = NSImage(named: "MenuBarIconTemplate") {
+            Image(nsImage: menuBarIcon).accessibilityLabel("Nommac")
+        } else {
+            Label("Nommac", systemImage: "hifispeaker")
+        }
     }
 }
 

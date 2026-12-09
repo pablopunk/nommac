@@ -1,28 +1,40 @@
 {
   "fill" : {
-    "automatic-gradient" : "extended-gray:1.00000,1.00000"
+    "linear-gradient" : [
+      "srgb:0.14118,0.27843,0.37255,1.00000",
+      "srgb:0.03137,0.05882,0.11373,1.00000"
+    ]
   },
   "groups" : [
     {
       "layers" : [
         {
           "image-name" : "speaker.png",
-          "name" : "speaker",
-          "position" : {
-            "scale" : 0.83,
-            "translation-in-points" : [
-              -3.969873077176251,
-              29.27025707918023
-            ]
-          }
+          "name" : "speaker"
         }
       ],
       "shadow" : {
-        "kind" : "neutral",
+        "kind" : "none",
         "opacity" : 0.5
       },
       "translucency" : {
-        "enabled" : true,
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "image-name" : "background.png",
+          "name" : "background"
+        }
+      ],
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : false,
         "value" : 0.5
       }
     }
